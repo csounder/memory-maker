@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Memory Maker - Create beautiful multimedia slideshows with photos, videos, and music. Free, open source, no server required."
+    />
+    <meta
+      name="keywords"
+      content="slideshow, multimedia, photos, videos, music, presentation, free, open source"
+    />
+    <meta name="author" content="Dr.C" />
+    <title>Memory Maker - Free Multimedia Slideshow Creator</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+          Cantarell, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+
+      header {
+        text-align: center;
+        padding: 60px 20px;
+        color: white;
+      }
+
+      h1 {
+        font-size: 3.5em;
+        margin-bottom: 20px;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+      }
+
+      .subtitle {
+        font-size: 1.4em;
+        margin-bottom: 30px;
+        opacity: 0.95;
+      }
+
+      .hero-buttons {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin-top: 40px;
+      }
+
+      .btn {
+        padding: 18px 40px;
+        font-size: 1.1em;
+        font-weight: 600;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-block;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      .btn-primary {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+        color: white;
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+      }
+
+      .btn-secondary {
+        background: white;
+        color: #667eea;
+      }
+
+      .btn-secondary:hover {
+        background: #f8f9fa;
+        transform: translateY(-3px);
+      }
+
+      .main-content {
+        background: white;
+        border-radius: 20px;
+        padding: 60px 40px;
+        margin-top: -40px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+      }
+
+      .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 40px;
+        margin: 60px 0;
+      }
+
+      .feature {
+        text-align: center;
+        padding: 30px;
+        border-radius: 12px;
+        background: #f8f9fa;
+        transition: all 0.3s ease;
+      }
+
+      .feature:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+      }
+
+      .feature-icon {
+        font-size: 3em;
+        margin-bottom: 20px;
+      }
+
+      .feature h3 {
+        font-size: 1.5em;
+        margin-bottom: 15px;
+        color: #667eea;
+      }
+
+      .feature p {
+        color: #666;
+        line-height: 1.8;
+      }
+
+      .section {
+        margin: 60px 0;
+      }
+
+      .section h2 {
+        font-size: 2.5em;
+        margin-bottom: 30px;
+        color: #333;
+        text-align: center;
+      }
+
+      .screenshot {
+        width: 100%;
+        max-width: 900px;
+        margin: 40px auto;
+        display: block;
+        border-radius: 12px;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+      }
+
+      .download-section {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        padding: 60px 40px;
+        border-radius: 20px;
+        text-align: center;
+        margin: 60px 0;
+      }
+
+      .download-section h2 {
+        color: white;
+        margin-bottom: 20px;
+      }
+
+      .download-section p {
+        font-size: 1.2em;
+        margin-bottom: 40px;
+        opacity: 0.95;
+      }
+
+      .download-options {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .download-btn {
+        background: white;
+        color: #667eea;
+        padding: 15px 30px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-weight: 600;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      .download-btn:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+      }
+
+      .docs-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+        margin: 40px 0;
+      }
+
+      .doc-card {
+        background: white;
+        border: 2px solid #667eea;
+        border-radius: 12px;
+        padding: 30px;
+        text-align: center;
+        text-decoration: none;
+        color: #333;
+        transition: all 0.3s ease;
+      }
+
+      .doc-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 25px rgba(102, 126, 234, 0.2);
+        background: #f8f9fa;
+      }
+
+      .doc-icon {
+        font-size: 3em;
+        margin-bottom: 15px;
+      }
+
+      .doc-card h3 {
+        font-size: 1.4em;
+        margin-bottom: 10px;
+        color: #667eea;
+      }
+
+      .doc-card p {
+        color: #666;
+      }
+
+      .specs {
+        background: #f8f9fa;
+        padding: 40px;
+        border-radius: 12px;
+        margin: 40px 0;
+      }
+
+      .specs-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+        margin-top: 30px;
+      }
+
+      .spec-item {
+        padding: 20px;
+        background: white;
+        border-radius: 8px;
+        border-left: 4px solid #667eea;
+      }
+
+      .spec-item h4 {
+        color: #667eea;
+        margin-bottom: 10px;
+      }
+
+      .spec-item ul {
+        list-style: none;
+        padding-left: 0;
+      }
+
+      .spec-item li {
+        padding: 5px 0;
+        color: #666;
+      }
+
+      .spec-item li::before {
+        content: "✓ ";
+        color: #4caf50;
+        font-weight: bold;
+        margin-right: 8px;
+      }
+
+      footer {
+        text-align: center;
+        padding: 40px 20px;
+        color: white;
+        margin-top: 60px;
+      }
+
+      footer a {
+        color: white;
+        text-decoration: underline;
+      }
+
+      .badge {
+        display: inline-block;
+        padding: 8px 16px;
+        background: #4caf50;
+        color: white;
+        border-radius: 20px;
+        font-size: 0.9em;
+        font-weight: 600;
+        margin: 10px 5px;
+      }
+
+      .badge.new {
+        background: #f5576c;
+      }
+
+      @media (max-width: 768px) {
+        h1 {
+          font-size: 2.5em;
+        }
+
+        .subtitle {
+          font-size: 1.1em;
+        }
+
+        .hero-buttons {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .btn {
+          width: 100%;
+          max-width: 300px;
+        }
+
+        .features {
+          grid-template-columns: 1fr;
+        }
+
+        .main-content {
+          padding: 40px 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>🎬 Memory Maker</h1>
+        <p class="subtitle">
+          Create Beautiful Multimedia Slideshows<br />
+          Photos • Videos • Music • All in One
+        </p>
+        <div class="badges">
+          <span class="badge">Free & Open Source</span>
+          <span class="badge">No Installation Required</span>
+          <span class="badge">Works Offline</span>
+          <span class="badge new">Version 3.0</span>
+        </div>
+        <div class="hero-buttons">
+          <a href="MemoryMaker.html" class="btn btn-primary">🚀 Launch App</a>
+          <a href="#download" class="btn btn-secondary">📥 Download</a>
+        </div>
+      </header>
+
+      <div class="main-content">
+        <section class="section">
+          <h2>✨ Why Memory Maker?</h2>
+          <div class="features">
+            <div class="feature">
+              <div class="feature-icon">🎥</div>
+              <h3>Unified Media</h3>
+              <p>
+                Combine photos and videos in a single seamless slideshow. Drag,
+                drop, and reorder with ease.
+              </p>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🎵</div>
+              <h3>Smart Music</h3>
+              <p>
+                Add multiple songs with automatic transitions. Control timing,
+                mute, and play-to-end for each track.
+              </p>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🎨</div>
+              <h3>Creative Layering</h3>
+              <p>
+                Background videos and images with adjustable opacity. Create
+                stunning visual effects.
+              </p>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">💾</div>
+              <h3>Folder-Based Saving</h3>
+              <p>
+                No file size limits! Save large projects as organized folders
+                with separate media files.
+              </p>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">⚡</div>
+              <h3>No Server Needed</h3>
+              <p>
+                Single HTML file. No installation, no server, no internet
+                required. Just open and create!
+              </p>
+            </div>
+            <div class="feature">
+              <div class="feature-icon">🔒</div>
+              <h3>Privacy First</h3>
+              <p>
+                Everything stays on your computer. Your media never leaves your
+                device.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>🎯 Perfect For</h2>
+          <div class="specs">
+            <div class="specs-grid">
+              <div class="spec-item">
+                <h4>Personal Projects</h4>
+                <ul>
+                  <li>Vacation memories</li>
+                  <li>Family gatherings</li>
+                  <li>Wedding presentations</li>
+                  <li>Birthday celebrations</li>
+                </ul>
+              </div>
+              <div class="spec-item">
+                <h4>Professional Use</h4>
+                <ul>
+                  <li>Client presentations</li>
+                  <li>Portfolio showcases</li>
+                  <li>Event documentation</li>
+                  <li>Training materials</li>
+                </ul>
+              </div>
+              <div class="spec-item">
+                <h4>Educational</h4>
+                <ul>
+                  <li>Class projects</li>
+                  <li>Study guides</li>
+                  <li>Lecture supplements</li>
+                  <li>Student portfolios</li>
+                </ul>
+              </div>
+              <div class="spec-item">
+                <h4>Creative Work</h4>
+                <ul>
+                  <li>Music videos</li>
+                  <li>Art galleries</li>
+                  <li>Photo essays</li>
+                  <li>Storytelling</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>🚀 Quick Start</h2>
+          <div style="max-width: 800px; margin: 0 auto; text-align: left">
+            <ol
+              style="
+                font-size: 1.1em;
+                line-height: 2;
+                padding-left: 40px;
+                color: #555;
+              "
+            >
+              <li><strong>Open MemoryMaker.html</strong> in Chrome or Edge</li>
+              <li><strong>Click "Add Section"</strong> to create sections</li>
+              <li>
+                <strong>Upload media</strong> - drag images/videos to grids
+              </li>
+              <li>
+                <strong>Add music</strong> and configure timing (optional)
+              </li>
+              <li>
+                <strong>Save your project</strong> (JSON or folder format)
+              </li>
+              <li><strong>Click "▶ Start Slideshow"</strong> to present!</li>
+            </ol>
+          </div>
+        </section>
+
+        <section class="section">
+          <h2>📚 Documentation</h2>
+          <div class="docs-grid">
+            <a href="QUICK_START.html" class="doc-card">
+              <div class="doc-icon">⚡</div>
+              <h3>Quick Start Guide</h3>
+              <p>Get up and running in 5 minutes</p>
+            </a>
+            <a href="USER_MANUAL.html" class="doc-card">
+              <div class="doc-icon">📖</div>
+              <h3>User Manual</h3>
+              <p>Complete feature documentation</p>
+            </a>
+            <a href="TECHNICAL_MANUAL.html" class="doc-card">
+              <div class="doc-icon">⚙️</div>
+              <h3>Technical Manual</h3>
+              <p>Code architecture and details</p>
+            </a>
+            <a href="TROUBLESHOOTING.html" class="doc-card">
+              <div class="doc-icon">🔧</div>
+              <h3>Troubleshooting</h3>
+              <p>Solutions to common issues</p>
+            </a>
+          </div>
+        </section>
+
+        <section class="section specs" id="download">
+          <h2 style="margin-bottom: 20px">💻 Technical Specifications</h2>
+          <div class="specs-grid">
+            <div class="spec-item">
+              <h4>Supported Formats</h4>
+              <ul>
+                <li>Images: JPG, PNG, GIF, WebP, HEIC</li>
+                <li>Videos: MP4, WebM, Ogg</li>
+                <li>Audio: MP3, WAV, OGG, M4A</li>
+              </ul>
+            </div>
+            <div class="spec-item">
+              <h4>Browser Support</h4>
+              <ul>
+                <li>Chrome 86+ (recommended)</li>
+                <li>Edge 86+ (recommended)</li>
+                <li>Firefox (limited folder support)</li>
+                <li>Safari (limited folder support)</li>
+              </ul>
+            </div>
+            <div class="spec-item">
+              <h4>File Size Limits</h4>
+              <ul>
+                <li>JSON format: ~200 MB</li>
+                <li>Folder format: Unlimited</li>
+                <li>Individual videos: No limit</li>
+              </ul>
+            </div>
+            <div class="spec-item">
+              <h4>Features</h4>
+              <ul>
+                <li>Drag-and-drop reordering</li>
+                <li>Automatic music transitions</li>
+                <li>Video mute/play-to-end controls</li>
+                <li>Opacity layering effects</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <div class="download-section">
+          <h2>📥 Download Memory Maker</h2>
+          <p>
+            Single HTML file. No installation. Works offline.<br />
+            Free and open source under MIT License.
+          </p>
+          <div class="download-options">
+            <a href="MemoryMaker.html" download class="download-btn">
+              💾 Download App (188 KB)
+            </a>
+            <a href="docs.zip" download class="download-btn">
+              📚 Download All Docs
+            </a>
+          </div>
+          <p style="margin-top: 30px; font-size: 0.9em; opacity: 0.8">
+            Version 3.0 • Released March 10, 2026 • Latest Build
+          </p>
+        </div>
+
+        <section class="section">
+          <h2>❤️ Open Source</h2>
+          <p
+            style="
+              text-align: center;
+              font-size: 1.1em;
+              color: #666;
+              max-width: 800px;
+              margin: 0 auto;
+              line-height: 1.8;
+            "
+          >
+            Memory Maker is completely free and open source. No ads, no
+            tracking, no accounts, no subscriptions. Built with love by Dr.C
+            using Claude AI. Feel free to use, modify, and share!
+          </p>
+        </section>
+      </div>
+
+      <footer>
+        <p>
+          Created by <strong>Dr.C</strong> (Claude) • March 2026<br />
+          MIT License • No rights reserved • Use freely
+        </p>
+        <p style="margin-top: 20px; opacity: 0.8">
+          Questions or feedback? Open the console (F12) for detailed debugging
+          info!
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

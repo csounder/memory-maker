@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quick Start Guide - Memory Maker</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        line-height: 1.8;
+        color: #333;
+        background: #f5f7fa;
+        padding: 20px;
+      }
+
+      .container {
+        max-width: 900px;
+        margin: 0 auto;
+        background: white;
+        padding: 50px;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      h1 {
+        color: #667eea;
+        font-size: 2.8em;
+        margin-bottom: 10px;
+      }
+
+      .subtitle {
+        color: #999;
+        font-size: 1.2em;
+        margin-bottom: 40px;
+      }
+
+      h2 {
+        color: #667eea;
+        font-size: 2em;
+        margin: 40px 0 20px 0;
+        padding-bottom: 10px;
+        border-bottom: 3px solid #667eea;
+      }
+
+      h3 {
+        color: #555;
+        font-size: 1.5em;
+        margin: 30px 0 15px 0;
+      }
+
+      p {
+        margin-bottom: 20px;
+        color: #555;
+      }
+
+      .step {
+        background: #f8f9fa;
+        padding: 25px;
+        margin: 25px 0;
+        border-left: 5px solid #667eea;
+        border-radius: 8px;
+      }
+
+      .step-number {
+        display: inline-block;
+        background: #667eea;
+        color: white;
+        width: 35px;
+        height: 35px;
+        border-radius: 50%;
+        text-align: center;
+        line-height: 35px;
+        font-weight: bold;
+        margin-right: 15px;
+      }
+
+      .step h3 {
+        display: inline;
+        color: #667eea;
+        margin: 0;
+      }
+
+      .step-content {
+        margin-top: 15px;
+        padding-left: 50px;
+      }
+
+      ul,
+      ol {
+        margin-left: 30px;
+        margin-bottom: 20px;
+      }
+
+      li {
+        margin: 10px 0;
+      }
+
+      code {
+        background: #f4f4f4;
+        padding: 3px 8px;
+        border-radius: 4px;
+        font-family: "Courier New", monospace;
+        color: #e83e8c;
+      }
+
+      .tip {
+        background: #e7f3ff;
+        border-left: 5px solid #2196f3;
+        padding: 20px;
+        margin: 25px 0;
+        border-radius: 8px;
+      }
+
+      .tip::before {
+        content: "💡 TIP: ";
+        font-weight: bold;
+        color: #2196f3;
+      }
+
+      .warning {
+        background: #fff3cd;
+        border-left: 5px solid #ff9800;
+        padding: 20px;
+        margin: 25px 0;
+        border-radius: 8px;
+      }
+
+      .warning::before {
+        content: "⚠️ IMPORTANT: ";
+        font-weight: bold;
+        color: #ff9800;
+      }
+
+      .button {
+        display: inline-block;
+        background: #667eea;
+        color: white;
+        padding: 12px 30px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: 600;
+        margin: 10px 10px 10px 0;
+        transition: all 0.3s;
+      }
+
+      .button:hover {
+        background: #5568d3;
+        transform: translateY(-2px);
+      }
+
+      .button.secondary {
+        background: #6c757d;
+      }
+
+      .back-link {
+        display: inline-block;
+        color: #667eea;
+        text-decoration: none;
+        margin-bottom: 30px;
+        font-weight: 600;
+      }
+
+      .back-link:hover {
+        text-decoration: underline;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 25px 0;
+      }
+
+      th,
+      td {
+        padding: 12px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+      }
+
+      th {
+        background: #667eea;
+        color: white;
+      }
+
+      tr:hover {
+        background: #f8f9fa;
+      }
+
+      @media print {
+        body {
+          background: white;
+        }
+        .container {
+          box-shadow: none;
+          padding: 20px;
+        }
+        .button,
+        .back-link {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <a href="index.html" class="back-link">← Back to Home</a>
+
+      <h1>⚡ Quick Start Guide</h1>
+      <p class="subtitle">Get started with Memory Maker in 5 minutes</p>
+
+      <p>
+        Welcome! This guide will have you creating beautiful multimedia
+        slideshows in no time. Let's get started!
+      </p>
+
+      <h2>📥 Step 1: Get Memory Maker</h2>
+
+      <div class="step">
+        <span class="step-number">1</span>
+        <h3>Download the App</h3>
+        <div class="step-content">
+          <p>
+            Download <code>MemoryMaker.html</code> to your computer. That's it -
+            just one file!
+          </p>
+          <a href="MemoryMaker.html" download class="button"
+            >💾 Download MemoryMaker.html</a
+          >
+        </div>
+      </div>
+
+      <div class="step">
+        <span class="step-number">2</span>
+        <h3>Open in Browser</h3>
+        <div class="step-content">
+          <p>
+            Double-click the file to open it in your browser. For best results,
+            use:
+          </p>
+          <ul>
+            <li>✅ <strong>Chrome</strong> (recommended)</li>
+            <li>✅ <strong>Edge</strong> (recommended)</li>
+            <li>⚠️ Firefox (folder save not supported)</li>
+            <li>⚠️ Safari (folder save not supported)</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tip">
+        No installation required! The file works completely offline. Your media
+        never leaves your computer.
+      </div>
+
+      <h2>🎬 Step 2: Create Your First Slideshow</h2>
+
+      <div class="step">
+        <span class="step-number">3</span>
+        <h3>Add a Section</h3>
+        <div class="step-content">
+          <p>
+            Click the <code>+ Add Section</code> button at the top of the page.
+          </p>
+          <p>
+            A colorful section card will appear. This is where you'll organize
+            your media.
+          </p>
+        </div>
+      </div>
+
+      <div class="step">
+        <span class="step-number">4</span>
+        <h3>Upload Your Media</h3>
+        <div class="step-content">
+          <p>Each section has several upload buttons:</p>
+          <table>
+            <tr>
+              <th>Button</th>
+              <th>Color</th>
+              <th>Purpose</th>
+            </tr>
+            <tr>
+              <td><strong>Front Image</strong></td>
+              <td style="background: #d4edda">Green</td>
+              <td>Main photos that appear in slideshow</td>
+            </tr>
+            <tr>
+              <td><strong>Front Video</strong></td>
+              <td style="background: #cce5ff">Blue</td>
+              <td>Main videos that appear in slideshow</td>
+            </tr>
+            <tr>
+              <td><strong>Back Image</strong></td>
+              <td style="background: #e2d3f4">Purple</td>
+              <td>Background images (behind main media)</td>
+            </tr>
+            <tr>
+              <td><strong>Back Video</strong></td>
+              <td style="background: #d9c8e8">Deep Purple</td>
+              <td>Background videos (behind main media)</td>
+            </tr>
+            <tr>
+              <td><strong>Music</strong></td>
+              <td style="background: #ffe5d9">Orange-Red</td>
+              <td>Audio files to play during this section</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+
+      <div class="step">
+        <span class="step-number">5</span>
+        <h3>Configure Settings</h3>
+        <div class="step-content">
+          <p>Adjust these settings for each section:</p>
+          <ul>
+            <li>
+              <strong>Sec/Media:</strong> How long (1-60 seconds) each
+              photo/video shows
+            </li>
+            <li>
+              <strong>BG Sec/Media:</strong> How long (1-60 seconds) each
+              background shows
+            </li>
+            <li>
+              <strong>Opacity:</strong> Transparency of foreground (0-100%)
+            </li>
+            <li>
+              <strong>Music Timer:</strong> Seconds (1-600) before next song
+              plays
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tip">
+        You can reorder media by dragging and dropping the thumbnails! Click the
+        <strong>X</strong> button to remove items.
+      </div>
+
+      <div class="step">
+        <span class="step-number">6</span>
+        <h3>Start Slideshow</h3>
+        <div class="step-content">
+          <p>
+            Click the big <code>▶ Start Slideshow</code> button at the top of
+            the page.
+          </p>
+          <p>Your slideshow will open in fullscreen mode!</p>
+        </div>
+      </div>
+
+      <h2>🎮 Step 3: Control Your Slideshow</h2>
+
+      <h3>Slideshow Controls</h3>
+      <p>When the slideshow is running, you'll see these controls:</p>
+
+      <table>
+        <tr>
+          <th>Control</th>
+          <th>Function</th>
+        </tr>
+        <tr>
+          <td><strong>Opacity Slider</strong></td>
+          <td>Adjust foreground transparency in real-time</td>
+        </tr>
+        <tr>
+          <td><strong>◀ Prev Front / Next Front ▶</strong></td>
+          <td>Navigate through foreground images/videos</td>
+        </tr>
+        <tr>
+          <td><strong>Pause (Blue)</strong></td>
+          <td>Pause/resume everything (master control)</td>
+        </tr>
+        <tr>
+          <td><strong>◀ Prev Back / Next Back ▶</strong></td>
+          <td>Navigate through background images/videos</td>
+        </tr>
+        <tr>
+          <td><strong>◀ Prev Section / Next Section ▶</strong></td>
+          <td>Move between sections</td>
+        </tr>
+        <tr>
+          <td><strong>Music Controls</strong></td>
+          <td>Volume, prev/next song, pause music</td>
+        </tr>
+        <tr>
+          <td><strong>Video Volume</strong></td>
+          <td>Control video audio level</td>
+        </tr>
+      </table>
+
+      <h3>Keyboard Shortcuts</h3>
+      <table>
+        <tr>
+          <th>Key</th>
+          <th>Action</th>
+        </tr>
+        <tr>
+          <td><code>Left/Right Arrows</code></td>
+          <td>Navigate media within section</td>
+        </tr>
+        <tr>
+          <td><code>Up/Down Arrows</code></td>
+          <td>Navigate between sections</td>
+        </tr>
+        <tr>
+          <td><code>Spacebar</code></td>
+          <td>Play/Pause slideshow</td>
+        </tr>
+        <tr>
+          <td><code>M</code></td>
+          <td>Toggle music play/pause</td>
+        </tr>
+        <tr>
+          <td><code>H</code></td>
+          <td>Show/Hide controls</td>
+        </tr>
+        <tr>
+          <td><code>C</code></td>
+          <td>Show/Hide caption</td>
+        </tr>
+        <tr>
+          <td><code>Escape</code></td>
+          <td>Close slideshow</td>
+        </tr>
+      </table>
+
+      <h2>💾 Step 4: Save Your Project</h2>
+
+      <div class="step">
+        <span class="step-number">7</span>
+        <h3>Choose Save Format</h3>
+        <div class="step-content">
+          <p>You have two options:</p>
+
+          <h4>Option 1: Save Project (JSON)</h4>
+          <ul>
+            <li>✅ Single file, easy to share</li>
+            <li>✅ Works in all browsers</li>
+            <li>⚠️ Limited to ~200 MB total</li>
+            <li><strong>Best for:</strong> Small projects, quick backups</li>
+          </ul>
+
+          <h4>Option 2: Save as Folder</h4>
+          <ul>
+            <li>✅ No size limits!</li>
+            <li>✅ Organized folder structure</li>
+            <li>✅ Easy to edit media files</li>
+            <li>⚠️ Requires Chrome or Edge</li>
+            <li><strong>Best for:</strong> Large projects with videos</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="warning">
+        For projects with videos over 50 MB, use
+        <strong>"📁 Save as Folder"</strong> to avoid size limits!
+      </div>
+
+      <div class="step">
+        <span class="step-number">8</span>
+        <h3>Load Your Project Later</h3>
+        <div class="step-content">
+          <p>To continue working on your project:</p>
+          <ul>
+            <li>
+              <strong>JSON files:</strong> Click
+              <code>📂 Load Project (JSON)</code> and select the .json file
+            </li>
+            <li>
+              <strong>Folder projects:</strong> Click
+              <code>📂 Load from Folder</code> and select the project folder
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>🎨 Pro Tips</h2>
+
+      <div class="tip">
+        <strong>Layering Effect:</strong> Add a background video with low
+        opacity foreground for stunning visual effects!
+      </div>
+
+      <div class="tip">
+        <strong>Music Flow:</strong> Set Music Timer to 60+ seconds and
+        Sec/Media to 5 seconds. Music will play through multiple images
+        smoothly.
+      </div>
+
+      <div class="tip">
+        <strong>Video Control:</strong> Uncheck "Play to end" on videos to use
+        your section timer. Check it to let videos play completely.
+      </div>
+
+      <div class="tip">
+        <strong>Compress Videos:</strong> Use HandBrake (free) to reduce video
+        file sizes by 70-90% before uploading. Preset: "Fast 720p30"
+      </div>
+
+      <h2>🆘 Need Help?</h2>
+
+      <p>If something isn't working:</p>
+      <ol>
+        <li>Press <code>F12</code> to open the browser console</li>
+        <li>Look for error messages or warnings</li>
+        <li>
+          Check the
+          <a href="TROUBLESHOOTING.html" style="color: #667eea"
+            >Troubleshooting Guide</a
+          >
+        </li>
+        <li>Most issues are explained in the console with solutions!</li>
+      </ol>
+
+      <div style="text-align: center; margin: 50px 0">
+        <a href="MemoryMaker.html" class="button">🚀 Launch Memory Maker</a>
+        <a href="USER_MANUAL.html" class="button secondary"
+          >📖 Read Full Manual</a
+        >
+      </div>
+
+      <hr style="margin: 50px 0; border: none; border-top: 2px solid #eee" />
+
+      <h2>📚 What's Next?</h2>
+
+      <p>Now that you know the basics, explore these resources:</p>
+      <ul>
+        <li>
+          <strong
+            ><a href="USER_MANUAL.html" style="color: #667eea"
+              >User Manual</a
+            ></strong
+          >
+          - Complete feature documentation
+        </li>
+        <li>
+          <strong
+            ><a href="TECHNICAL_MANUAL.html" style="color: #667eea"
+              >Technical Manual</a
+            ></strong
+          >
+          - How the code works
+        </li>
+        <li>
+          <strong
+            ><a href="TROUBLESHOOTING.html" style="color: #667eea"
+              >Troubleshooting</a
+            ></strong
+          >
+          - Fix common issues
+        </li>
+      </ul>
+
+      <div
+        style="
+          text-align: center;
+          margin-top: 60px;
+          padding-top: 30px;
+          border-top: 2px solid #eee;
+          color: #999;
+        "
+      >
+        <p>Memory Maker v3.0 • Created by Dr.C • March 2026</p>
+        <p style="margin-top: 10px">
+          <a href="index.html" style="color: #667eea">← Back to Home</a>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

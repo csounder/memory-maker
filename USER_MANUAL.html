@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Manual - Memory Maker</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.8;
+            color: #333;
+            background: #f5f7fa;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #667eea;
+            font-size: 3em;
+            margin-bottom: 10px;
+            border-bottom: 4px solid #667eea;
+            padding-bottom: 20px;
+        }
+        h2 {
+            color: #667eea;
+            font-size: 2.2em;
+            margin: 50px 0 20px 0;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+        h3 {
+            color: #555;
+            font-size: 1.7em;
+            margin: 35px 0 15px 0;
+        }
+        h4 {
+            color: #667eea;
+            font-size: 1.3em;
+            margin: 25px 0 10px 0;
+        }
+        p { margin-bottom: 20px; color: #555; }
+        ul, ol { margin-left: 30px; margin-bottom: 20px; }
+        li { margin: 10px 0; }
+        code {
+            background: #f4f4f4;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-family: 'Courier New', monospace;
+            color: #e83e8c;
+            font-size: 0.95em;
+        }
+        .info-box {
+            background: #e7f3ff;
+            border-left: 5px solid #2196f3;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+        }
+        .tip-box {
+            background: #e8f5e9;
+            border-left: 5px solid #4caf50;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+        }
+        .warning-box {
+            background: #fff3cd;
+            border-left: 5px solid #ff9800;
+            padding: 20px;
+            margin: 25px 0;
+            border-radius: 8px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-size: 0.95em;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background: #667eea;
+            color: white;
+            font-weight: 600;
+        }
+        tr:hover { background: #f8f9fa; }
+        .toc {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 30px 0;
+        }
+        .toc h2 { margin-top: 0; border: none; font-size: 1.8em; }
+        .toc ul { list-style: none; margin-left: 0; }
+        .toc li { margin: 8px 0; }
+        .toc a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .toc a:hover { text-decoration: underline; }
+        .back-link {
+            display: inline-block;
+            color: #667eea;
+            text-decoration: none;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+        .back-link:hover { text-decoration: underline; }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .feature-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+        }
+        .feature-card h4 { margin-top: 0; }
+        img { max-width: 100%; height: auto; margin: 20px 0; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Back to Home</a>
+        
+        <h1>📖 Memory Maker User Manual</h1>
+        <p style="font-size: 1.2em; color: #999; margin-bottom: 40px;">Complete Guide to All Features • Version 3.0</p>
+
+        <div class="toc">
+            <h2>📑 Table of Contents</h2>
+            <ul>
+                <li><a href="#overview">1. Overview</a></li>
+                <li><a href="#interface">2. Interface Guide</a></li>
+                <li><a href="#sections">3. Working with Sections</a></li>
+                <li><a href="#media">4. Media Management</a></li>
+                <li><a href="#audio">5. Music & Audio</a></li>
+                <li><a href="#slideshow">6. Slideshow Controls</a></li>
+                <li><a href="#saving">7. Saving & Loading</a></li>
+                <li><a href="#tips">8. Tips & Best Practices</a></li>
+                <li><a href="#reference">9. Quick Reference</a></li>
+            </ul>
+        </div>
+
+        <h2 id="overview">1. Overview</h2>
+        
+        <p>Memory Maker is a powerful, browser-based multimedia slideshow creator that runs entirely on your computer. No server, no installation, no internet required after initial download.</p>
+
+        <h3>What Makes Memory Maker Special?</h3>
+        
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h4>🎥 Unified Media</h4>
+                <p>Mix photos and videos seamlessly in a single slideshow.</p>
+            </div>
+            <div class="feature-card">
+                <h4>🎨 Visual Layering</h4>
+                <p>Background media with adjustable foreground opacity for creative effects.</p>
+            </div>
+            <div class="feature-card">
+                <h4>🎵 Smart Audio</h4>
+                <p>Multiple songs with automatic transitions and per-track controls.</p>
+            </div>
+            <div class="feature-card">
+                <h4>💾 Flexible Storage</h4>
+                <p>Save as compact JSON or organized folders - no size limits!</p>
+            </div>
+            <div class="feature-card">
+                <h4>🔒 Privacy First</h4>
+                <p>Everything stays on your device. No uploads, no tracking.</p>
+            </div>
+            <div class="feature-card">
+                <h4>⚡ No Installation</h4>
+                <p>Single HTML file. Works offline. Pure convenience.</p>
+            </div>
+        </div>
+
+        <h2 id="interface">2. Interface Guide</h2>
+
+        <h3>Main Interface Components</h3>
+
+        <h4>Top Controls</h4>
+        <table>
+            <tr>
+                <th>Control</th>
+                <th>Function</th>
+            </tr>
+            <tr>
+                <td><code>+ Add Section</code></td>
+                <td>Creates a new section for organizing media</td>
+            </tr>
+            <tr>
+                <td><code>▶ Start Slideshow</code></td>
+                <td>Begins fullscreen presentation</td>
+            </tr>
+            <tr>
+                <td><code>Section Playback</code></td>
+                <td>Dropdown: Sequential/Random/Manual section navigation</td>
+            </tr>
+            <tr>
+                <td><code>💾 Save Project (JSON)</code></td>
+                <td>Save as single file (< 200 MB recommended)</td>
+            </tr>
+            <tr>
+                <td><code>📁 Save as Folder</code></td>
+                <td>Save as folder with separate files (unlimited size)</td>
+            </tr>
+            <tr>
+                <td><code>📂 Load Project (JSON)</code></td>
+                <td>Load previously saved JSON project</td>
+            </tr>
+            <tr>
+                <td><code>📂 Load from Folder</code></td>
+                <td>Load folder-based project</td>
+            </tr>
+        </table>
+
+        <h4>Project Size Indicator</h4>
+        <p>Located below the controls, shows:</p>
+        <ul>
+            <li>Total project size in MB</li>
+            <li>Number of images, videos, and audio files</li>
+            <li>Color-coded warnings (yellow >100MB, red >150MB)</li>
+        </ul>
+
+        <div class="tip-box">
+            <strong>💡 Tip:</strong> If size indicator shows red, use "📁 Save as Folder" instead of JSON format.
+        </div>
+
+        <h2 id="sections">3. Working with Sections</h2>
+
+        <h3>What is a Section?</h3>
+        <p>Sections are containers that group related media together. Each section can have:</p>
+        <ul>
+            <li>Foreground media (images and videos)</li>
+            <li>Background media (images and videos)</li>
+            <li>Audio tracks (music)</li>
+            <li>Custom timing and display settings</li>
+            <li>Descriptions and labels</li>
+        </ul>
+
+        <h3>Creating Sections</h3>
+        <ol>
+            <li>Click <code>+ Add Section</code> button</li>
+            <li>A new colored section card appears</li>
+            <li>Each section gets a unique color from the palette</li>
+            <li>Default label is "Section X" (editable)</li>
+        </ol>
+
+        <h3>Section Settings</h3>
+
+        <h4>Label & Description</h4>
+        <ul>
+            <li><strong>Section Label:</strong> Click "Edit" to rename. Shows in slideshow.</li>
+            <li><strong>Description:</strong> Optional text displayed during slideshow (below images)</li>
+        </ul>
+
+        <h4>Timing Controls</h4>
+        <table>
+            <tr>
+                <th>Setting</th>
+                <th>Range</th>
+                <th>Purpose</th>
+            </tr>
+            <tr>
+                <td><strong>Sec/Media</strong></td>
+                <td>1-60 seconds</td>
+                <td>How long each foreground image/video displays</td>
+            </tr>
+            <tr>
+                <td><strong>BG Sec/Media</strong></td>
+                <td>1-60 seconds</td>
+                <td>How long each background image/video displays</td>
+            </tr>
+            <tr>
+                <td><strong>Opacity</strong></td>
+                <td>0-100%</td>
+                <td>Foreground transparency (0=invisible, 100=solid)</td>
+            </tr>
+            <tr>
+                <td><strong>Music Timer</strong></td>
+                <td>1-600 seconds</td>
+                <td>Time before crossfading to next song</td>
+            </tr>
+        </table>
+
+        <div class="info-box">
+            <strong>ℹ️ Note:</strong> Sec/Media timer and Music Timer work independently. You can have music playing through multiple images.
+        </div>
+
+        <h3>Section Management</h3>
+        <ul>
+            <li><strong>Background Color:</strong> Automatically assigned from palette (cycles through 8 colors)</li>
+            <li><strong>Remove Section:</strong> Click the red <code>✖ Remove</code> button at bottom of section</li>
+            <li><strong>Reorder Sections:</strong> Not yet supported - sections play in order created</li>
+        </ul>
+
+        <h2 id="media">4. Media Management</h2>
+
+        <h3>Upload Buttons</h3>
+
+        <table>
+            <tr>
+                <th>Button</th>
+                <th>Color</th>
+                <th>Media Type</th>
+                <th>Layer</th>
+            </tr>
+            <tr>
+                <td><strong>Front Image</strong></td>
+                <td style="background: #d4edda;">Green</td>
+                <td>JPG, PNG, GIF, WebP, HEIC</td>
+                <td>Foreground</td>
+            </tr>
+            <tr>
+                <td><strong>Front Video</strong></td>
+                <td style="background: #cce5ff;">Blue</td>
+                <td>MP4, WebM, Ogg</td>
+                <td>Foreground</td>
+            </tr>
+            <tr>
+                <td><strong>Back Image</strong></td>
+                <td style="background: #e2d3f4;">Purple</td>
+                <td>JPG, PNG, GIF, WebP, HEIC</td>
+                <td>Background</td>
+            </tr>
+            <tr>
+                <td><strong>Back Video</strong></td>
+                <td style="background: #d9c8e8;">Deep Purple</td>
+                <td>MP4, WebM, Ogg</td>
+                <td>Background</td>
+            </tr>
+        </table>
+
+        <h3>Media Grid</h3>
+        <p>After uploading, media appears in grids:</p>
+        <ul>
+            <li><strong>Thumbnails:</strong> Visual preview of each item</li>
+            <li><strong>File Names:</strong> Displayed below each thumbnail</li>
+            <li><strong>Video Size:</strong> Shows file size in MB for videos</li>
+            <li><strong>Remove Button (X):</strong> Appears on hover - click to delete</li>
+        </ul>
+
+        <h3>Video Controls</h3>
+        <p>Each video thumbnail has checkboxes at the bottom:</p>
+
+        <h4>☐ Mute</h4>
+        <ul>
+            <li>Controls whether video audio plays during slideshow</li>
+            <li>Checked = Video is silent during slideshow</li>
+            <li>Unchecked = Video plays with audio (volume adjustable in slideshow)</li>
+        </ul>
+
+        <h4>☐ Play to end</h4>
+        <ul>
+            <li>Controls whether video plays completely or uses section timer</li>
+            <li>Checked = Video plays to completion, then advances</li>
+            <li>Unchecked = Video uses "Sec/Media" timer (may be interrupted)</li>
+        </ul>
+
+        <div class="warning-box">
+            <strong>⚠️ Important:</strong> Background videos default to Muted=true. Foreground videos default to Muted=false.
+        </div>
+
+        <h3>Drag and Drop Reordering</h3>
+        <ol>
+            <li>Click and hold on any media thumbnail</li>
+            <li>Drag to desired position in grid</li>
+            <li>Drop to reorder</li>
+            <li>Works for both foreground and background media</li>
+        </ol>
+
+        <h3>File Size Considerations</h3>
+
+        <table>
+            <tr>
+                <th>Media Type</th>
+                <th>Recommended Size</th>
+                <th>Notes</th>
+            </tr>
+            <tr>
+                <td>Images</td>
+                <td>< 5 MB each</td>
+                <td>Web-optimized JPG works best</td>
+            </tr>
+            <tr>
+                <td>Videos</td>
+                <td>< 50 MB each</td>
+                <td>Use HandBrake to compress if larger</td>
+            </tr>
+            <tr>
+                <td>Audio</td>
+                <td>< 10 MB each</td>
+                <td>MP3 at 128-192 kbps is sufficient</td>
+            </tr>
+        </table>
+
+        <div class="tip-box">
+            <strong>💡 Pro Tip:</strong> Compress videos with HandBrake (free) using "Fast 720p30" preset before uploading. Reduces size by 70-90% with minimal quality loss!
+        </div>
+
+        <h2 id="audio">5. Music & Audio</h2>
+
+        <h3>Adding Music</h3>
+        <ol>
+            <li>Click <code>Music</code> button (orange-red)</li>
+            <li>Select one or more audio files</li>
+            <li>Files appear in list below upload buttons</li>
+            <li>Supports: MP3, WAV, OGG, M4A</li>
+        </ol>
+
+        <h3>Audio Controls</h3>
+
+        <p>Each audio file in the list has:</p>
+
+        <h4>▶ Play Button</h4>
+        <ul>
+            <li>Preview audio before slideshow</li>
+            <li>Becomes "Stop" button when playing</li>
+            <li>Only one preview plays at a time</li>
+        </ul>
+
+        <h4>☐ Mute Checkbox</h4>
+        <ul>
+            <li>Skip this track during slideshow</li>
+            <li>Useful for temporarily disabling a song without deleting</li>
+        </ul>
+
+        <h4>☐ Play to end Checkbox</h4>
+        <ul>
+            <li>Checked = Play entire song, ignore Music Timer</li>
+            <li>Unchecked = Use Music Timer to crossfade to next song</li>
+            <li>Useful when songs vary in length</li>
+        </ul>
+
+        <h4>✖ Remove Button</h4>
+        <ul>
+            <li>Delete audio file from section</li>
+            <li>Stops playback if currently previewing</li>
+        </ul>
+
+        <h3>Music Timer</h3>
+        <p>Located next to the Music upload button:</p>
+        <ul>
+            <li><strong>Range:</strong> 1-600 seconds</li>
+            <li><strong>Default:</strong> 60 seconds</li>
+            <li><strong>Function:</strong> Time before crossfading to next song</li>
+            <li><strong>Override:</strong> "Play to end" checkbox bypasses this timer</li>
+        </ul>
+
+        <div class="info-box">
+            <strong>Example:</strong> Music Timer = 60s, Sec/Media = 5s<br>
+            Result: Music plays through 12 images (60 ÷ 5 = 12) before switching to next song.
+        </div>
+
+        <h3>Music Playback Behavior</h3>
+
+        <p><strong>During Slideshow:</strong></p>
+        <ul>
+            <li>First song in section plays automatically</li>
+            <li>Songs loop through the list continuously</li>
+            <li>Muted songs are skipped</li>
+            <li>Volume adjustable via slideshow controls</li>
+            <li>Independent of image/video timing</li>
+        </ul>
+
+        <p><strong>Section Changes:</strong></p>
+        <ul>
+            <li>Music stops when leaving section</li>
+            <li>New section's first song starts</li>
+            <li>No crossfade between sections (instant switch)</li>
+        </ul>
+
+        <h2 id="slideshow">6. Slideshow Controls</h2>
+
+        <h3>Starting the Slideshow</h3>
+        <ol>
+            <li>Add media to at least one section</li>
+            <li>Click <code>▶ Start Slideshow</code></li>
+            <li>Slideshow opens in fullscreen modal</li>
+            <li>Only sections with media are included</li>
+        </ol>
+
+        <div class="warning-box">
+            <strong>⚠️ Note:</strong> If no sections have media, you'll see an error message. Add photos or videos first!
+        </div>
+
+        <h3>Control Layout</h3>
+
+        <p>The slideshow interface has three rows of controls:</p>
+
+        <h4>Row 1: Media Navigation</h4>
+        <table>
+            <tr>
+                <th>Control</th>
+                <th>Function</th>
+            </tr>
+            <tr>
+                <td>Opacity Slider</td>
+                <td>Adjust foreground transparency (0-100%)</td>
+            </tr>
+            <tr>
+                <td>◀ Prev Front</td>
+                <td>Previous foreground image/video</td>
+            </tr>
+            <tr>
+                <td>Next Front ▶</td>
+                <td>Next foreground image/video</td>
+            </tr>
+            <tr>
+                <td>Pause (Blue)</td>
+                <td>Master play/pause (everything stops)</td>
+            </tr>
+            <tr>
+                <td>◀ Prev Back</td>
+                <td>Previous background image/video</td>
+            </tr>
+            <tr>
+                <td>Next Back ▶</td>
+                <td>Next background image/video</td>
+            </tr>
+        </table>
+
+        <h4>Row 2: Section Navigation</h4>
+        <table>
+            <tr>
+                <td>◀ Prev Section</td>
+                <td>Go to previous section</td>
+            </tr>
+            <tr>
+                <td>Next Section ▶</td>
+                <td>Go to next section</td>
+            </tr>
+        </table>
+
+        <h4>Row 3: Audio Controls</h4>
+        <table>
+            <tr>
+                <td>Music Volume Slider</td>
+                <td>Adjust music playback volume (0-100%)</td>
+            </tr>
+            <tr>
+                <td>◀ Prev Song</td>
+                <td>Play previous song in list</td>
+            </tr>
+            <tr>
+                <td>Pause Music (Blue)</td>
+                <td>Pause/resume music only</td>
+            </tr>
+            <tr>
+                <td>Next Song ▶</td>
+                <td>Play next song in list</td>
+            </tr>
+            <tr>
+                <td>Video Volume Slider</td>
+                <td>Adjust video audio volume (0-100%)</td>
+            </tr>
+        </table>
+
+        <h3>Additional Controls</h3>
+
+        <table>
+            <tr>
+                <th>Button</th>
+                <th>Function</th>
+            </tr>
+            <tr>
+                <td>Hide/Show Controls</td>
+                <td>Toggle visibility of all control buttons</td>
+            </tr>
+            <tr>
+                <td>Hide/Show Caption</td>
+                <td>Toggle visibility of section info overlay</td>
+            </tr>
+            <tr>
+                <td>✖ Close</td>
+                <td>Exit slideshow, return to editor</td>
+            </tr>
+        </table>
+
+        <h3>Information Display</h3>
+
+        <p>The caption area shows:</p>
+        <ul>
+            <li><strong>Section Label:</strong> Name of current section</li>
+            <li><strong>Media Counter:</strong> "Image 2 of 5 | Section 1 of 3"</li>
+            <li><strong>Description:</strong> Section description text (if set)</li>
+            <li><strong>Music Info:</strong> Current song and track number</li>
+        </ul>
+
+        <h3>Keyboard Shortcuts</h3>
+
+        <table>
+            <tr>
+                <th>Key</th>
+                <th>Action</th>
+                <th>Details</th>
+            </tr>
+            <tr>
+                <td><code>Left Arrow</code></td>
+                <td>Previous Media</td>
+                <td>Go back one image/video in section</td>
+            </tr>
+            <tr>
+                <td><code>Right Arrow</code></td>
+                <td>Next Media</td>
+                <td>Advance to next image/video</td>
+            </tr>
+            <tr>
+                <td><code>Up Arrow</code></td>
+                <td>Previous Section</td>
+                <td>Jump to previous section</td>
+            </tr>
+            <tr>
+                <td><code>Down Arrow</code></td>
+                <td>Next Section</td>
+                <td>Jump to next section</td>
+            </tr>
+            <tr>
+                <td><code>Spacebar</code></td>
+                <td>Play/Pause</td>
+                <td>Master play/pause toggle</td>
+            </tr>
+            <tr>
+                <td><code>M</code></td>
+                <td>Music Play/Pause</td>
+                <td>Toggle music only</td>
+            </tr>
+            <tr>
+                <td><code>H</code></td>
+                <td>Hide/Show Controls</td>
+                <td>Toggle control buttons</td>
+            </tr>
+            <tr>
+                <td><code>C</code></td>
+                <td>Hide/Show Caption</td>
+                <td>Toggle info overlay</td>
+            </tr>
+            <tr>
+                <td><code>Escape</code></td>
+                <td>Close Slideshow</td>
+                <td>Return to editor</td>
+            </tr>
+        </table>
+
+        <h3>Automatic Playback</h3>
+
+        <p><strong>Sequential Mode</strong> (default):</p>
+        <ul>
+            <li>Advances through media using "Sec/Media" timer</li>
+            <li>Moves to next section when current section ends</li>
+            <li>Loops back to first section after last</li>
+        </ul>
+
+        <p><strong>Random Mode:</strong></p>
+        <ul>
+            <li>Picks random section after current one ends</li>
+            <li>Avoids repeating same section twice in a row</li>
+            <li>Still uses "Sec/Media" timer for images</li>
+        </ul>
+
+        <p><strong>Manual Mode:</strong></p>
+        <ul>
+            <li>Auto-advance disabled</li>
+            <li>Use arrow keys or buttons to navigate</li>
+            <li>Music still auto-advances if timer set</li>
+        </ul>
+
+        <h2 id="saving">7. Saving & Loading</h2>
+
+        <h3>Save Formats Comparison</h3>
+
+        <table>
+            <tr>
+                <th>Feature</th>
+                <th>JSON Format</th>
+                <th>Folder Format</th>
+            </tr>
+            <tr>
+                <td><strong>File Structure</strong></td>
+                <td>Single .json file</td>
+                <td>Folder with subfolders</td>
+            </tr>
+            <tr>
+                <td><strong>Size Limit</strong></td>
+                <td>~200 MB recommended</td>
+                <td>Unlimited</td>
+            </tr>
+            <tr>
+                <td><strong>Browser Support</strong></td>
+                <td>All browsers</td>
+                <td>Chrome/Edge only</td>
+            </tr>
+            <tr>
+                <td><strong>Sharing</strong></td>
+                <td>Easy (single file)</td>
+                <td>Zip folder first</td>
+            </tr>
+            <tr>
+                <td><strong>Editing Files</strong></td>
+                <td>Difficult (base64 encoded)</td>
+                <td>Easy (native files)</td>
+            </tr>
+            <tr>
+                <td><strong>Best For</strong></td>
+                <td>Small projects, sharing</td>
+                <td>Large projects, archiving</td>
+            </tr>
+        </table>
+
+        <h3>Saving as JSON</h3>
+
+        <ol>
+            <li>Click <code>💾 Save Project (JSON)</code></li>
+            <li>Browser prompts to choose location</li>
+            <li>File saves as <code>project_TIMESTAMP.json</code></li>
+            <li>Contains all settings and media (base64 encoded)</li>
+        </ol>
+
+        <div class="info-box">
+            <strong>JSON Format Details:</strong><br>
+            • Version 2.0 format<br>
+            • Pretty-printed (human-readable)<br>
+            • Images/videos stored as base64 data URLs<br>
+            • Audio stored as base64 data URLs<br>
+            • ~33% larger than original file sizes
+        </div>
+
+        <h3>Saving as Folder</h3>
+
+        <ol>
+            <li>Click <code>📁 Save as Folder</code></li>
+            <li>Browser asks to select destination folder</li>
+            <li>New project folder created: <code>MemoryMaker_TIMESTAMP</code></li>
+            <li>Contains:
+                <ul>
+                    <li><code>project.json</code> - Settings only (no embedded media)</li>
+                    <li><code>media/</code> - All images and videos</li>
+                    <li><code>audio/</code> - All music files</li>
+                </ul>
+            </li>
+        </ol>
+
+        <div class="info-box">
+            <strong>Folder Format Details:</strong><br>
+            • Version 3.0 format<br>
+            • Files named sequentially: media_0_name.jpg, media_1_name.mp4<br>
+            • No base64 encoding (native file formats)<br>
+            • project.json only ~few KB<br>
+            • Easy to replace/edit individual files
+        </div>
+
+        <div class="warning-box">
+            <strong>⚠️ Folder Save Requirement:</strong> Chrome 86+ or Edge 86+ required. Not supported in Firefox or Safari yet.
+        </div>
+
+        <h3>Loading Projects</h3>
+
+        <h4>Load JSON Project:</h4>
+        <ol>
+            <li>Click <code>📂 Load Project (JSON)</code></li>
+            <li>Select the .json file</li>
+            <li>Project loads (may take time for large files)</li>
+            <li>All sections recreated in editor</li>
+        </ol>
+
+        <h4>Load Folder Project:</h4>
+        <ol>
+            <li>Click <code>📂 Load from Folder</code></li>
+            <li><strong>Important:</strong> Select the PROJECT FOLDER (not individual files!)</li>
+            <li>Browser loads all files in folder</li>
+            <li>Looks for:
+                <ul>
+                    <li>project.json in root</li>
+                    <li>Files in media/ subfolder</li>
+                    <li>Files in audio/ subfolder</li>
+                </ul>
+            </li>
+            <li>Reconstructs project</li>
+        </ol>
+
+        <div class="tip-box">
+            <strong>💡 Loading Tip:</strong> Open browser console (F12) while loading to see progress. Missing files are reported with warnings.
+        </div>
+
+        <h3>Backward Compatibility</h3>
+
+        <p>Memory Maker v3.0 can load projects from older versions:</p>
+        <ul>
+            <li><strong>v1.0 format:</strong> Separate images/videos arrays → Converts to unified media arrays</li>
+            <li><strong>v2.0 format:</strong> Unified arrays → Loads directly</li>
+            <li><strong>v3.0 format:</strong> Folder-based → Current format</li>
+        </ul>
+
+        <p>All old projects automatically convert to new format on load!</p>
+
+        <h2 id="tips">8. Tips & Best Practices</h2>
+
+        <h3>Performance Optimization</h3>
+
+        <div class="tip-box">
+            <strong>Compress Videos Before Upload</strong><br>
+            Use HandBrake (free) with "Fast 720p30" preset:<br>
+            • Download: <a href="https://handbrake.fr" target="_blank">https://handbrake.fr</a><br>
+            • Reduces file size by 70-90%<br>
+            • 1080p → 720p usually unnoticeable on screen<br>
+            • Example: 200 MB → 30 MB
+        </div>
+
+        <h3>Creative Effects</h3>
+
+        <h4>Layered Video Background</h4>
+        <ol>
+            <li>Add background video (nature scenes work well)</li>
+            <li>Add foreground images (portraits, text, etc.)</li>
+            <li>Set foreground opacity to 70-90%</li>
+            <li>Result: Images float over moving background</li>
+        </ol>
+
+        <h4>Ken Burns Effect</h4>
+        <p>Create motion with static images:</p>
+        <ol>
+            <li>Use high-resolution images</li>
+            <li>Set long transition time (10-15 seconds)</li>
+            <li>Browser's image scaling creates subtle zoom</li>
+        </ol>
+
+        <h4>Music Video Style</h4>
+        <ol>
+            <li>Add song with strong beat</li>
+            <li>Set Sec/Media to match beat (e.g., 2 seconds)</li>
+            <li>Add many photos for quick cuts</li>
+            <li>Result: Photos sync with music rhythm</li>
+        </ol>
+
+        <h3>Organizational Tips</h3>
+
+        <ul>
+            <li><strong>Section Strategy:</strong> One section per event/theme/location</li>
+            <li><strong>Media Order:</strong> Arrange chronologically or by visual flow</li>
+            <li><strong>Background Usage:</strong> Subtle, low-contrast backgrounds work best</li>
+            <li><strong>Music Selection:</strong> Match mood to section content</li>
+            <li><strong>Save Frequently:</strong> Use JSON for quick backups, folder for finals</li>
+        </ul>
+
+        <h3>Project Structure Example</h3>
+
+        <div class="info-box">
+            <strong>Wedding Slideshow Structure:</strong><br><br>
+            <strong>Section 1: "Getting Ready"</strong><br>
+            • 10 photos of preparation<br>
+            • Soft piano music<br>
+            • Sec/Media: 4 seconds<br><br>
+            
+            <strong>Section 2: "Ceremony"</strong><br>
+            • 15 photos + 2 video clips<br>
+            • Classical music<br>
+            • Sec/Media: 5 seconds<br>
+            • Videos: Play to end (for vows)<br><br>
+            
+            <strong>Section 3: "Reception"</strong><br>
+            • 20 photos<br>
+            • Upbeat dance music<br>
+            • Sec/Media: 3 seconds<br>
+            • Background: Subtle texture
+        </div>
+
+        <h3>Troubleshooting Quick Fixes</h3>
+
+        <table>
+            <tr>
+                <th>Problem</th>
+                <th>Quick Fix</th>
+            </tr>
+            <tr>
+                <td>Next Section button disabled</td>
+                <td>Check that multiple sections have media loaded</td>
+            </tr>
+            <tr>
+                <td>Video plays full length</td>
+                <td>Uncheck "Play to end" on video</td>
+            </tr>
+            <tr>
+                <td>Folder load fails</td>
+                <td>Select PROJECT folder, not media/audio subfolders</td>
+            </tr>
+            <tr>
+                <td>Large file won't save</td>
+                <td>Use "Save as Folder" instead of JSON</td>
+            </tr>
+            <tr>
+                <td>Audio not playing</td>
+                <td>Check browser console for errors, try different browser</td>
+            </tr>
+        </table>
+
+        <h2 id="reference">9. Quick Reference</h2>
+
+        <h3>File Formats</h3>
+        <ul>
+            <li><strong>Images:</strong> JPG, PNG, GIF, WebP, HEIC</li>
+            <li><strong>Videos:</strong> MP4 (H.264), WebM, Ogg</li>
+            <li><strong>Audio:</strong> MP3, WAV, OGG, M4A</li>
+        </ul>
+
+        <h3>Size Recommendations</h3>
+        <ul>
+            <li>Images: < 5 MB each</li>
+            <li>Videos: < 50 MB each (compress larger files)</li>
+            <li>Audio: < 10 MB each</li>
+            <li>Total project (JSON): < 200 MB</li>
+            <li>Total project (Folder): Unlimited</li>
+        </ul>
+
+        <h3>Keyboard Shortcuts</h3>
+        <ul>
+            <li><code>←/→</code> - Navigate media</li>
+            <li><code>↑/↓</code> - Navigate sections</li>
+            <li><code>Space</code> - Play/pause</li>
+            <li><code>M</code> - Music play/pause</li>
+            <li><code>H</code> - Hide/show controls</li>
+            <li><code>C</code> - Hide/show caption</li>
+            <li><code>Esc</code> - Close slideshow</li>
+        </ul>
+
+        <h3>Browser Compatibility</h3>
+        <table>
+            <tr>
+                <th>Feature</th>
+                <th>Chrome</th>
+                <th>Edge</th>
+                <th>Firefox</th>
+                <th>Safari</th>
+            </tr>
+            <tr>
+                <td>Basic Features</td>
+                <td>✅</td>
+                <td>✅</td>
+                <td>✅</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>JSON Save/Load</td>
+                <td>✅</td>
+                <td>✅</td>
+                <td>✅</td>
+                <td>✅</td>
+            </tr>
+            <tr>
+                <td>Folder Save/Load</td>
+                <td>✅</td>
+                <td>✅</td>
+                <td>❌</td>
+                <td>❌</td>
+            </tr>
+            <tr>
+                <td>Audio Playback</td>
+                <td>✅</td>
+                <td>✅</td>
+                <td>✅</td>
+                <td>✅</td>
+            </tr>
+        </table>
+
+        <h3>Technical Limits</h3>
+        <ul>
+            <li>Maximum sections: Unlimited (practical limit ~100)</li>
+            <li>Maximum media per section: Unlimited (practical limit ~500)</li>
+            <li>Maximum audio files per section: Unlimited (practical limit ~20)</li>
+            <li>Video duration: No limit</li>
+            <li>Image dimensions: No limit (browser-dependent)</li>
+        </ul>
+
+        <hr style="margin: 50px 0; border: none; border-top: 2px solid #eee;">
+
+        <div style="text-align: center; color: #999;">
+            <p><strong>Memory Maker v3.0</strong></p>
+            <p>Created by Dr.C • March 2026 • MIT License</p>
+            <p style="margin-top: 20px;">
+                <a href="index.html" style="color: #667eea;">← Back to Home</a> •
+                <a href="QUICK_START.html" style="color: #667eea;">Quick Start</a> •
+                <a href="TECHNICAL_MANUAL.html" style="color: #667eea;">Technical Manual</a> •
+                <a href="TROUBLESHOOTING.html" style="color: #667eea;">Troubleshooting</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
